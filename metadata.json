@@ -1,0 +1,5 @@
+{
+  "name": "SyncChat",
+  "description": "A real-time, multi-user chat application built with WebSockets and Express.",
+  "requestFramePermissions": []
+}
